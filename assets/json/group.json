@@ -1,10 +1,16 @@
 {
   "members": {
+    "Jenni Häkkinen": {
+      "startdate": "10-2026",
+      "enddate": "02-2027",
+      "role": "Visiting PhD student",
+      "status": "present"
+    },
     "Freya Neal": {
       "startdate": "06-2026",
       "enddate": "09-2026",
       "role": "Summer undergraduate project",
-      "status": "present"
+      "status": "past"
     },
     "Jemma Evelyn": {
       "startdate": "10-2025",
